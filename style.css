@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  height: 100vh;
+}
+
+header {
+  background-color: lightsteelblue;
+  text-align: center;
+  padding: 20px;
+}
+
+#colors_sec {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  text-align: center;
+  height: 60vh;
+}
+
+section div {
+  width: 100px;
+  height: 100px;
+  border: 1px solid gray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+#greet_sec {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.text_input {
+  width: 200px;
+  padding: 10px;
+  border: 1px solid gray;
+  height: 30px;
+}
+
+.greet_button {
+  padding: 7px 12px;
+  margin-left: 10px;
+  cursor: pointer;
+}
